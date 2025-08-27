@@ -1,0 +1,5 @@
+{
+    "require": {
+        "route4me/route4me-php": "^1.2"
+    }
+}

@@ -1,0 +1,63 @@
+{
+    "_readme": [
+        "This file locks the dependencies of your project to a known state",
+        "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
+        "This file is @generated automatically"
+    ],
+    "content-hash": "0805cba9bf98400e0c846104d584be2e",
+    "packages": [
+        {
+            "name": "route4me/route4me-php",
+            "version": "1.2.1",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/route4me/route4me-php-sdk.git",
+                "reference": "569fa793c04efee6415fd2eada6fa1ba07dc497b"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/route4me/route4me-php-sdk/zipball/569fa793c04efee6415fd2eada6fa1ba07dc497b",
+                "reference": "569fa793c04efee6415fd2eada6fa1ba07dc497b",
+                "shasum": ""
+            },
+            "require": {
+                "php": ">=7"
+            },
+            "require-dev": {
+                "phpunit/phpunit": "6.4.3"
+            },
+            "type": "library",
+            "autoload": {
+                "psr-0": {
+                    "Route4Me": "src/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "authors": [
+                {
+                    "name": "Igor Route4Me",
+                    "email": "igor@route4me.com"
+                },
+                {
+                    "name": "Oleg Route4Me",
+                    "email": "oleg@route4me.com"
+                }
+            ],
+            "description": "Access Route4Me's logistics-as-a-service API using our PHP SDK",
+            "support": {
+                "issues": "https://github.com/route4me/route4me-php-sdk/issues",
+                "source": "https://github.com/route4me/route4me-php-sdk/tree/v1.2.1"
+            },
+            "time": "2021-02-08T18:00:21+00:00"
+        }
+    ],
+    "packages-dev": [],
+    "aliases": [],
+    "minimum-stability": "stable",
+    "stability-flags": [],
+    "prefer-stable": false,
+    "prefer-lowest": false,
+    "platform": [],
+    "platform-dev": [],
+    "plugin-api-version": "2.6.0"
+}

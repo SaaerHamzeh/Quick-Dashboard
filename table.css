@@ -1,0 +1,293 @@
+:root {
+    --body-color: rgb(210, 210, 210);
+    --sidbar-color: #EE1D23;
+    --text-color: white;
+    --a-hover-color: red;
+    --switch-toggle: black;
+    --home: rgb(255, 235, 235);
+    --home-switch: rgb(255, 235, 235);
+    --home-text: rgb(0, 0, 0);
+    --cart--: #EE1D23;
+    --h6--: black;
+    --statistics--: rgba(240, 240, 240, 0.452);
+    --admin--: rgb(255, 255, 255);
+    --tr--: white;
+}
+
+body.dark {
+    --body-color: rgb(210, 210, 210);
+    --sidbar-color: black;
+    --text-color: white;
+    --a-hover-color: red;
+    --switch-toggle: #EE1D23;
+    --home: rgb(44, 44, 44);
+    --home-switch: #EE1D23;
+    --home-text: rgb(255, 255, 255);
+    --cart--: rgba(0, 0, 0, 0.8);
+    --h6--: #EE1D23;
+    --statistics--: rgba(0, 0, 0, 0.8);
+    --admin--: rgb(255, 255, 255);
+    --tr--: #EE1D23;
+}
+
+General styling for the table #table1,
+#row {
+    width: 90%;
+    margin: auto;
+    background-color: rgba(0, 128, 0, 0.414);
+}
+
+#table1 th {
+    /* background-color: #b74343; */
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    text-align: center;
+    color: #ffffffd3;
+    background-color: #EE1D23;
+    border: none;
+}
+
+#table1 td {
+    font-size: medium;
+    padding: 10px;
+    text-align: center;
+    position: relative;
+    transition: all 0.3s ease;
+    color: rgb(252, 238, 238);
+    border: none;
+}
+
+
+#table1 tbody tr:hover {
+    background-color: #ffffff;
+    color: #EE1D23;
+    transform: scale(1.02);
+    box-shadow: 0 0 10px #780000, 0 0 20px #ec5858, 0 0 30px #ab3c3c;
+}
+
+#table1 thead th[colspan="4"] {
+    font-size: 24px;
+    background-color: #000000;
+    color: #EE1D23;
+    text-align: center;
+    padding: 20px;
+    border-bottom: 2px solid #333333;
+    border-top: 2px solid #333333;
+
+}
+
+#table1 tbody tr:nth-child(odd),
+#table2 tbody tr:nth-child(odd) {
+    background-color: #2a2a2aaf;
+}
+
+#table1 tbody tr:nth-child(even) {
+    background-color: #1a1a1a;
+}
+
+
+#table1 tbody tr:hover td:after {
+    opacity: 1;
+}
+
+@media screen and (max-width: 500px) {
+    #table1 thead {
+        display: none;
+    }
+
+    #table1,
+    #table1 tbody,
+    #table1 tr,
+    #table1 td {
+        display: block;
+        width: 100%;
+    }
+
+    #table1 tr {
+        margin-bottom: 15px;
+    }
+
+    #table1 td {
+        padding-left: 30%;
+        text-align: left;
+    }
+
+    #table1 tbody tr td::before {
+        display: block;
+    }
+}
+
+/* ________________________________________________________ */
+::-webkit-scrollbar {
+    width: 12px;
+}
+
+::-webkit-scrollbar-track {
+    background: #EE1D23;
+}
+
+::-webkit-scrollbar-thumb {
+    background: rgb(255, 235, 235);
+    border-radius: 6px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: rgb(255, 235, 235);
+}
+
+/* ________________________________________________________ */
+
+#table2 {
+    width: 100%;
+    /* margin: 20px 0; */
+    border-collapse: none;
+    background-color: #1a1a1aa4;
+    color: #ffffff;
+    font-family: 'Arial', sans-serif;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.3);
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+}
+
+
+#table2 th {
+    /* background-color: #b74343; */
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    text-align: center;
+    color: #ffffffd3;
+    /* background-color: #541010a7; */
+    border-top: 1px #000000;
+
+}
+
+.table_container {
+    overflow-y: auto;
+    max-height: 600px;
+    width: 100%;
+    min-height: 250px;
+}
+
+.requests_container {
+    overflow-y: auto;
+    max-height: 400px;
+    height: 400px;
+    width: 100%;
+    min-height: 250px;
+    /* background-color: blue; */
+}
+
+.table_container #table2 thead th {
+    position: sticky;
+    top: 0;
+    z-index: 1;
+    background-color: #562222;
+
+}
+
+.requests_container #table1 thead th {
+    position: sticky;
+    top: 0;
+    z-index: 1;
+    background-color: black;
+    padding: 15px;
+    font-size: large;
+    color: #EE1D23;
+}
+
+.requests_container #table1 thead th tr:nth-child(2) {
+    color: var(--tr--);
+    background-color: yellow;
+}
+
+#table2 td {
+    font-size: medium;
+    padding: 10px;
+    text-align: center;
+    position: relative;
+    transition: all 0.3s ease;
+    border: none;
+    background-color: rgba(255, 151, 151, 0.215);
+    color: #ffffff;
+}
+
+#table2 thead .headTR {
+    text-align: center;
+    text-shadow: 1px 2px 2px rgb(255, 0, 0);
+    font-weight: bolder;
+    font-size: x-large;
+}
+
+@media screen and (max-width: 1200px) {
+
+    #table2,
+    #table2 tbody,
+    #table2 tr,
+    #table2 td {
+        font-size: 10px;
+    }
+}
+
+@media screen and (max-width: 800px) {
+
+    #table2,
+    #table2 tbody,
+    #table2 tr,
+    #table2 td {
+        font-size: 7.5px;
+    }
+}
+
+
+/* ___________________pop_up_divs_style_________________________ */
+
+/* إخفاء النماذج افتراضياً */
+.popupForm {
+    display: none;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 1001;
+}
+
+/* تغبيش الخلفية */
+#overlay {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(5px);
+    z-index: 1000;
+}
+
+/* زر إغلاق */
+.closeBtn {
+    background-color: #f44336;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    cursor: pointer;
+    float: right;
+}
+
+/* __________________buttons_style____________________ */
+
+.btn .showFormBtn {
+    padding: 8px 10px;
+    font-weight: bolder;
+    background-color: rgb(0, 0, 0);
+    color: #ffffff;
+    border: 1px solid white;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.btn .showFormBtn:hover {
+    background-color: #ffffff;
+    color: #EE1D23;
+}

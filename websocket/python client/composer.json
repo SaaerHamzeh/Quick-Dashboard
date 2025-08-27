@@ -1,0 +1,9 @@
+{
+    "require": {
+        "route4me/route4me-php": "^1.2",
+        "cboden/ratchet": "^0.4.4",
+        "rozklad/heremaps-flexible-polyline": "^1.0.3"
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
+}
